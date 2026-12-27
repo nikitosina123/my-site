@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MySite — Главная</title>
+
+    <!-- Подключаем шрифт Inter из Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Наш CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ============ ШАПКА ============ -->
+    <header class="header">
+      <div class="container header__inner">
+        <!-- Логотип -->
+        <a href="#" class="logo">
+          <span class="logo__icon">M</span>
+          <span class="logo__text">MySite</span>
+        </a>
+
+        <!-- Меню -->
+        <nav class="nav">
+          <a href="#" class="nav__link nav__link--active">Главная</a>
+          <a href="#" class="nav__link">Обо мне</a>
+          <a href="#" class="nav__link">Блог</a>
+          <a href="#" class="nav__link">Контакты</a>
+        </nav>
+
+        <!-- Кнопка -->
+        <a href="#" class="btn btn--dark">
+          Написать мне
+          <span class="btn__icon">➤</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <!-- Левая колонка -->
+        <div class="hero__content">
+          <span class="badge">● Привет!</span>
+
+          <h1 class="hero__title">
+            Рад видеть<br />
+            вас на моем сайте!
+          </h1>
+
+          <p class="hero__text">
+            Здесь я делюсь мыслями, идеями<br />
+            и полезной информацией.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#" class="btn btn--dark">
+              Узнать больше
+              <span class="btn__icon">→</span>
+            </a>
+            <a href="#" class="btn btn--outline">Перейти в блог</a>
+          </div>
+        </div>
+
+        <!-- Правая колонка (картинка) -->
+        <div class="hero__image">
+          <img
+            src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1200&q=80"
+            alt="Горы и озеро"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ОБО МНЕ ============ -->
+    <section class="about">
+      <div class="container about__inner">
+        <!-- Левая часть -->
+        <div class="about__content">
+          <span class="about__line"></span>
+          <h2 class="about__title">Обо мне</h2>
+          <p class="about__text">
+            Я — человек, который любит учиться,<br />
+            развиваться и находить новые интересы.<br />
+            На этом сайте вы найдете немного о моей<br />
+            жизни, увлечениях и мыслях.
+          </p>
+          <a href="#" class="btn btn--dark">
+            Узнать больше
+            <span class="btn__icon">→</span>
+          </a>
+        </div>
+
+        <!-- Правая часть (карточки) -->
+        <div class="about__cards">
+          <div class="card">
+            <div class="card__icon">💻</div>
+            <h3 class="card__title">Развитие</h3>
+            <p class="card__text">Постоянно учусь<br />и открываю новое</p>
+          </div>
+
+          <div class="card">
+            <div class="card__icon">♡</div>
+            <h3 class="card__title">Увлечения</h3>
+            <p class="card__text">Стараюсь находить<br />время для хобби</p>
+          </div>
+
+          <div class="card">
+            <div class="card__icon">☆</div>
+            <h3 class="card__title">Вдохновение</h3>
+            <p class="card__text">Делюсь тем, что<br />мотивирует</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ФУТЕР ============ -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p class="footer__copy">© 2025 MySite. Все права защищены.</p>
+
+        <div class="footer__socials">
+          <a href="#" class="social" aria-label="Telegram">➤</a>
+          <a href="#" class="social" aria-label="VK">VK</a>
+          <a href="#" class="social" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
